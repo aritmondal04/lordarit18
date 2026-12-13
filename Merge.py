@@ -1,9 +1,7 @@
-number=int(input('Enter the number:'))
-digits='0123456789'
-result=' '
-while number!=0:
-    result=digits[number%10]+result
-    number=number//10
-
-print(result)
-print(type(result))   
+rows=int(input('Enter a number:'))
+for i in range(1,rows+1):
+    for j in range(1,i+1):
+        print(j,end=' ')
+    for k in range(i-1,0,-1):
+        print(k,end=' ')
+    print()
