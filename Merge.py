@@ -1,8 +1,6 @@
 s=input('Enter the string:')
-flag=True
-for i in range(0,len(s)//2):
-    flag=False
-    print('NOT a plaindrome')
-    break
-if flag:
-    print('Palindrome')
+L=[]
+for i in s.split():
+    L.append(i[0].upper()+i[1:].lower())
+
+print(" ".join(L))
