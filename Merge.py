@@ -1,8 +1,2 @@
-number=int(input('Enter a number:'))
-digits='0123456789'
-result=' '
-while number!=0:
-    result=digits[number%10]+result
-    number=number//10
-print(result)
-print(type(result))
+#Sets
+print({1,2,3,4,5,6,7,8,9,10})
