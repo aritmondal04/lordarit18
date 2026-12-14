@@ -1,2 +1,3 @@
-a=b=c=5
-print(a,b,c)
+a=int(input('Enter a number:'))
+b=int(input('Enter second number:'))
+print('Difference=', a-b)
