@@ -1,22 +1,28 @@
-salary=float(input('Enter salary:'))
-experience=int(input('Enter years of experience:'))
-rating=float(input('Enter performance rating(1-5):'))
+amount=float(input('Enter purchase amount:'))
+member=input('Enter membership(Premium/Regular):')
 
-if experience<2:
-    bonus=0
+if amount<1000:
+    discount=0
 else:
-    if experience<5:
-        if rating>=4:
-            bonus=salary*0.10
+    if amount<5000:
+        if member.lower()=='premium':
+            discount=amount*0.10
         else:
-            bonus=salary*0.05
+            discount=amount*0.05
     else:
-        if rating>=4:
-            bonus=salary*0.15
-        elif rating>=3:
-            bonus=salary*0.10
+        if member.lower()=='premium':
+            discount=amount*0.20
         else:
-            bonus=salary*0.05
+            discount=amount*0.10
 
-print('Bonus=', bonus)
-print('Total Salary=', salary+bonus)
+Final_amount=amount-discount
+if Final_amount>10000:
+    delivery=0
+else:
+    delivery=100
+
+Final_amount=Final_amount+delivery
+
+print('Discount=', discount)
+print('Delivery Charge=', delivery)
+print('Final_amount=', Final_amount)
