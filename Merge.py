@@ -1,4 +1,7 @@
-for i in range(1,10):
-    if i==5:
-        continue
-    print(i)
+s=input('Enter the string:')
+counter=0
+
+for i in s:
+    counter+=1
+
+print('Length of the string is=', counter)
