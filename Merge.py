@@ -1,7 +1,3 @@
-s=input('Enter the string:')
-counter=0
-
-for i in s:
-    counter+=1
-
-print('Length of the string is=', counter)
+s=input('Enter the email:')
+pos=s.index('@')
+print(s[0:pos])
