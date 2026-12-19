@@ -1,5 +1,9 @@
-s=input('Enter the string:')
-L=[]
-for i in s.split():
-    L.append(i[0].upper()+i[1:].lower())
-print(" ".join(L))
+number=int(input('Enter the number:'))
+digits='01234546789'
+result=' '
+while number!=0:
+    result=digits[number%10]+result
+    number=number//10
+
+print(result)
+print(type(result))
