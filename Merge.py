@@ -1,9 +1,5 @@
-rows=int(input('Enter the rows:'))
+rows=6
 for i in range(1,rows+1):
-    for j in range(0,i):
-        print('*',end=' ')
-    print()
-for i in range(1,rows):
-    for j in range(rows-i,0,-1):
-        print('*',end=' ')
-    print()
+    print(' '*rows,end=' ')
+    print('* '*i)
+    rows=rows-1
