@@ -1,12 +1,5 @@
-n=int(input('Enter a number:'))
-start=2
-sum=0
-
-for i in range(0,n):
-    if i<n-1:
-        print(start,end='+')
-    else:
-        print(start)
-    sum=sum+start
-    start=start*10+2
-print(sum)
+for i in range(1,10):
+    for j in range(1,10):
+        for k in range(1,10):
+            for m in range(1,10):
+                print(i,j,k,m)
