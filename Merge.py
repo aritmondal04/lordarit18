@@ -1,15 +1,12 @@
-x=int(input('Enter 1 st number:'))
-y=int(input('Enter 2 nd number:'))
-if x>y:
-    greater=x
+x=int(input('Enter 1 st Number:'))
+y=int(input('Enter 2 nd Number:'))
+
+if x<y:
+    smaller=x
 else:
-    greater=y
+    smaller=y
+for i in range(1,smaller+1):
+    if (x%i==0) and (y%i==0):
+        hcf=i
 
-while True:
-    if (greater%x==0) and (greater%y==0):
-        lcm=greater
-        break
-
-    greater=greater+1
-
-print(lcm)
+print(hcf)
