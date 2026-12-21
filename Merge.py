@@ -1,8 +1,15 @@
-n=int(input('Enter the number:'))
-binary=[]
-while n>0:
-    binary.append(n%2)
-    n=n//2
+x=int(input('Enter 1 st number:'))
+y=int(input('Enter 2 nd number:'))
+if x>y:
+    greater=x
+else:
+    greater=y
 
-for i in binary[::-1]:
-    print(i,end='')
+while True:
+    if (greater%x==0) and (greater%y==0):
+        lcm=greater
+        break
+
+    greater=greater+1
+
+print(lcm)
