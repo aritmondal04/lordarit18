@@ -1,10 +1,10 @@
-rows=int(input('Enter the rows:'))
-for i in range(1,rows+1):
-    for j in range(0,i):
-        print('*',end=' ')
-    print()
-
-for i in range(1,rows):
-    for j in range(rows-i,0,-1):
-        print('*',end=' ')
-    print()
+x=10
+n=5
+sum=1
+s=' '
+print('1+',end='')
+for i in range(2,n+1):
+    sum=sum+x**i/i
+    s=s+'x^{}/{}+'.format(i,i)
+print(s[:-1])
+print(sum)
