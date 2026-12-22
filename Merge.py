@@ -1,10 +1,13 @@
-x=10
-n=5
-sum=1
-s=' '
-print('1+',end='')
-for i in range(2,n+1):
-    sum=sum+x**i/i
-    s=s+'x^{}/{}+'.format(i,i)
-print(s[:-1])
+n=int(input('Enter number of terms:'))
+start=2
+sum=0
+for i in range(0,n):
+    if i<n-1:
+        print(start,end='+')
+    else:
+        print(start)
+
+    sum=sum+start
+    sum=start*10+2
+
 print(sum)
