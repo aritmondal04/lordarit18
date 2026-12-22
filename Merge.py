@@ -1,5 +1,7 @@
-for i in range(1,5):
-    for j in range(1,5):
-        for k in range(1,5):
-            for l in range(1,5):
-                print(i,j,k,l)
+n=int(input('Enter the number:'))
+binary=[]
+while n>0:
+    binary.append(n%2)
+    n=n//2
+for i in binary[::-1]:
+    print(i,end='')
