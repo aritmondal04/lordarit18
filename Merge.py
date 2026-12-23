@@ -1,14 +1,5 @@
-n=int(input('Enter the number of terms:'))
-start=2
-sum=0
-
-for i in range(0,n):
-    if i<n-1:
-        print(start,end='+')
-    else:
-        print(start)
-
-    sum=sum+start
-    start=start*10+2
-
-print(sum)
+for i in range(1,4):
+    for j in range(1,4):
+        for k in range(1,5):
+            for m in range(1,5):
+                print(i,j,k,m)
