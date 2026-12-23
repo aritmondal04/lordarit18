@@ -1,11 +1,10 @@
 x=10
 n=5
+sum=0
+s=''
 
-sum=1
-s=' '
-print('1+',end='')
-for i in range(2,n+1):
-    sum=sum+x**i/i
-    s=s+'x^{}/{}+'.format(i,i)
+for i in range(1,n+1):
+    sum=sum+(1/i)*((x-1)/x)**i
+    s=s+'(1/i)*((x-1)/x)^{}+'.format(i,i)
 print(s[:-1])
 print(sum)
