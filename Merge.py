@@ -1,7 +1,5 @@
-n=int(input('Enter the number:'))
-binary=[]
-while n>0:
-    binary.append(n%2)
-    n=n//2
-for i in binary[::-1]:
-    print(i,end='')
+rows=int(input('Enter the rows:'))
+for i in range(0,rows):
+    for j in range(rows-i,0,-1):
+        print(j,end='')
+    print()
