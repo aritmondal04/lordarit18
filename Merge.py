@@ -1,9 +1,6 @@
-s='PyNative'
-upper=' '
-lower=' '
+s='I am 25 years and 10 months old'
+res=''
 for i in s:
-    if i.islower():
-        lower=lower+i
-    else:
-        upper=upper+i
-print(upper+lower)
+    if i.isdigit():
+        res=res+i
+print(res)
