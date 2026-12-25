@@ -1,7 +1,14 @@
-s='code practise quiz geeks'
+A='apple banana mango'
+B='banana fruits mango'
+
 L=[]
 
-for i in s.split():
-    L.append(i)
-L=L[::-1]
-print(" ".join(L))
+for i in A.split():
+    if i not in B and i not in L:
+        L.append(i)
+
+for j in B.split():
+    if j not in A and j not in L:
+        L.append(j)
+
+print(L)
