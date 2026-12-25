@@ -1,9 +1,4 @@
-L=[1,2,3]
+L=[1,2,3,1]
+L1=[3,2,1]
 
-print(id(L))
-print(id(L[0]))
-print(id(L[1]))
-print(id(L[2]))
-print(id(1))
-print(id(2))
-print(id(2))
+print(L==L1)
