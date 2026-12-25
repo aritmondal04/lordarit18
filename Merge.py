@@ -1,4 +1,6 @@
-L=[1,2,3,1]
-L1=[3,2,1]
-
-print(L==L1)
+print([])
+print([1,2,3,4,5])
+print([1,2,3,[4,5]])
+print([[[1,2],[3,4],[5,6],[7,8]]])
+print([1,True,5.6,5+6j,'Hello'])
+print(list('hello'))
