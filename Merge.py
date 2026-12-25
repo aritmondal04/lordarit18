@@ -1,7 +1,9 @@
-s='aaaabbbbccccddddeeeeffff'
-res=''
+L=[1,2,3]
 
-for i in s:
-    if i not in res:
-        res=res+i
-print(res)
+print(id(L))
+print(id(L[0]))
+print(id(L[1]))
+print(id(L[2]))
+print(id(1))
+print(id(2))
+print(id(2))
