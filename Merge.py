@@ -1,6 +1,3 @@
-print([])
-print([1,2,3,4,5])
-print([1,2,3,[4,5]])
-print([[[1,2],[3,4],[5,6],[7,8]]])
-print([1,True,5.6,5+6j,'Hello'])
-print(list('hello'))
+L=[1,2,3,4,5,6,7,8]
+L.extend([9,10,11])
+print(L)
