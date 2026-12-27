@@ -1,10 +1,10 @@
-num1=[23,45,67,78,34,67]
-num2=[34,89,55,56,39,67,67]
+L=['1ac21','23fg','456','098d','1','kls']
+prod_value=[]
+for item in L:
+    product=1
+    for char in item:
+        if char.isdigit():
+            product=product*int(char)
+    prod_value.append(prod_value)
 
-common=[]
-
-for i in num1:
-    for i in num2:
-        if i not in common:
-            common.append(i)
-print(common)
+print([i[1] for i in sorted(list(zip(prod_value,L)),reverse=True)])
