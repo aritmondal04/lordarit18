@@ -1,9 +1,11 @@
-list1=[1,2,3,4,5,6]
+L=[2,4,6,10,1]
 result=[]
-sum=0
 
-for i in list1:
-    sum=sum+i
-    result.append(sum)
+for i in L:
+    sum=0
+    for j in L:
+        if i<=j:
+            sum=sum+j
+        result.append(sum)
 
-print(result)
+    print(result)
