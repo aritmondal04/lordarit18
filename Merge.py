@@ -1,11 +1,10 @@
-L=[2,4,6,10,1]
-result=[]
+num1=[23,45,67,78,34,67]
+num2=[34,89,55,56,39,67,67]
 
-for i in L:
-    sum=0
-    for j in L:
-        if i<=j:
-            sum=sum+j
-        result.append(sum)
+common=[]
 
-    print(result)
+for i in num1:
+    for i in num2:
+        if i not in common:
+            common.append(i)
+print(common)
