@@ -1,13 +1,4 @@
-t1=()
-print(t1)
-t2=('hello',)
-print(t2)
-print(type(t2))
-t3=(1,2,3,4)
-print(type(t3))
-t4=(1,2,5,True,[1,2,3])
-print(t4)
-t5=(1,2,3,(4,5))
-print(t5)
-t6=tuple('hello')
-print(t6)
+curr_pop=10000
+for i in range(10,0,-1):
+    print(i,curr_pop)
+    curr_pop=curr_pop/1.1
