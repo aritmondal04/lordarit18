@@ -1,6 +1,13 @@
-matrix=[
-    [1,2,3]
-    [4,5,6]
-    [7,8,9]
-]
-[[row[i] for row in matrix] for i in range(len(matrix)) ]
+t1=()
+print(t1)
+t2=('hello',)
+print(t2)
+print(type(t2))
+t3=(1,2,3,4)
+print(type(t3))
+t4=(1,2,5,True,[1,2,3])
+print(t4)
+t5=(1,2,3,(4,5))
+print(t5)
+t6=tuple('hello')
+print(t6)
