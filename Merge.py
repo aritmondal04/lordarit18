@@ -1,5 +1,8 @@
-s=input('Enter the string:')
+s=input('Enter the email:')
+term=input('What would you like to search for?:')
+
 counter=0
 for i in s:
-    counter+=1
-print('Length of the string is=', counter)
+    if i==term:
+        counter+=1
+print('Frequency=', counter)
