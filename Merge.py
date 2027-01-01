@@ -1,10 +1,7 @@
-def factorial(n):
-    if n==0 or n==1:
-        return 1
-    else:
-        return n*factorial(n-1)
-num=int(input('Enter a number:'))
-if num<0:
-    print('Factorial is not defined for negative numbers')
-else:
-    print('Factorial=', factorial(num))
+print('Hello World')
+print('Arit Mondal')
+print(7)
+print(7.7)
+print(True)
+print('Hello',1,4.5,True)
+print('Hello',1,4.5,True,sep='/')
