@@ -1,12 +1,12 @@
-def factorial(n):
-    fact=1
+def fibonacci(n):
+    a=0
+    b=1
 
-    for i in range(1,n+1):
-        fact=fact*i
-
-    return fact
-num=int(input('Enter a numebr:'))
+    for i in range(n):
+        print(a,end='')
+        a,b=b,a+b
+num=int(input('Enter a number:'))
 if num<0:
-    print('Number is not defined for negative numbers')
+    print('Please enter a non-negatiev Number')
 else:
-    print('Factorial=', factorial(num))
+    print('Fibonacci=', fibonacci(num))
