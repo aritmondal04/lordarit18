@@ -1,23 +1,10 @@
-def analyze_strings(s):
-    vowels=0
-    constants=0
-
-    for ch in s.lower():
-        if ch.isalpha():
-            if ch in 'aeiou':
-                vowels+=1
-            else:
-                constants+=1
-
-    cleaned=" ".join(ch.lower() for ch in s if ch.isalnum())
-    if cleaned==cleaned[::-1]:
-        palindrome='Yes'
+def factorial(n):
+    if n==0 or n==1:
+        return 1
     else:
-        palindrome='No'
-
-    return vowels, constants, palindrome
-text=input('Enter a string:')
-v,c,p=analyze_strings(text)
-print('Number of vowels=', v)
-print('Number of constants=', c)
-print('Palindrome yes or no=', p)
+        return n*factorial(n-1)
+num=int(input('Enter a number:'))
+if num<0:
+    print('Factorial is not defined for negative numbers')
+else:
+    print('Factorial=', factorial(num))
